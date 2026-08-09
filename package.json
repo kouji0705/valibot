@@ -5,20 +5,27 @@
   "type": "module",
   "description": "Valibotを動かしながら学ぶためのTypeScript教材",
   "scripts": {
-    "lesson:01": "node --import tsx src/lessons/01-first-schema.ts",
-    "lesson:02": "node --import tsx src/lessons/02-object-and-pipe.ts",
-    "lesson:03": "node --import tsx src/lessons/03-errors.ts",
-    "lesson:04": "node --import tsx src/lessons/04-transform.ts",
-    "lesson:05": "node --import tsx src/lessons/05-variant.ts",
-    "lesson:06": "node --import tsx src/lessons/06-practical-api.ts",
-    "lessons": "npm run lesson:01 && npm run lesson:02 && npm run lesson:03 && npm run lesson:04 && npm run lesson:05 && npm run lesson:06",
-    "exercise": "node --import tsx src/exercises/profile.ts",
+    "example:01": "node --import tsx src/examples/01-form-validation.ts",
+    "example:02": "node --import tsx src/examples/02-api-response.ts",
+    "example:03": "node --import tsx src/examples/03-search-params.ts",
+    "example:04": "node --import tsx src/examples/04-workers-env.ts",
+    "example:05": "node --import tsx src/examples/05-branded-domain-types.ts",
+    "example:06": "node --import tsx src/examples/06-variant.ts",
+    "examples": "npm run example:01 && npm run example:02 && npm run example:03 && npm run example:04 && npm run example:05 && npm run example:06",
+    "test": "node --test src/examples/*.test.ts",
+    "test:01": "node --test src/examples/01-form-validation.test.ts",
+    "test:02": "node --test src/examples/02-api-response.test.ts",
+    "test:03": "node --test src/examples/03-search-params.test.ts",
+    "test:04": "node --test src/examples/04-workers-env.test.ts",
+    "test:05": "node --test src/examples/05-branded-domain-types.test.ts",
+    "test:06": "node --test src/examples/06-variant.test.ts",
     "check": "tsc --noEmit"
   },
   "dependencies": {
     "valibot": "^1.4.2"
   },
   "devDependencies": {
+    "@types/node": "^26.2.0",
     "tsx": "^4.20.5",
     "typescript": "^5.9.3"
   }
