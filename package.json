@@ -1,0 +1,25 @@
+{
+  "name": "valibot-learning-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Valibotを動かしながら学ぶためのTypeScript教材",
+  "scripts": {
+    "lesson:01": "node --import tsx src/lessons/01-first-schema.ts",
+    "lesson:02": "node --import tsx src/lessons/02-object-and-pipe.ts",
+    "lesson:03": "node --import tsx src/lessons/03-errors.ts",
+    "lesson:04": "node --import tsx src/lessons/04-transform.ts",
+    "lesson:05": "node --import tsx src/lessons/05-variant.ts",
+    "lesson:06": "node --import tsx src/lessons/06-practical-api.ts",
+    "lessons": "npm run lesson:01 && npm run lesson:02 && npm run lesson:03 && npm run lesson:04 && npm run lesson:05 && npm run lesson:06",
+    "exercise": "node --import tsx src/exercises/profile.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "valibot": "^1.4.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.3"
+  }
+}
